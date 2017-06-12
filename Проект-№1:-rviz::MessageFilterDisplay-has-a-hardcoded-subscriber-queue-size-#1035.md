@@ -14,8 +14,10 @@
 1. Установить ROS из исходников на сайте ros.org ([инструкция](http://wiki.ros.org/kinetic/Installation/Source))
 2. В созданном workspace заменить содержимое папки src/rviz/src/ на содержимое этого репозитория (в формате pull request подразумевается, что файлы из этого репозитория уже включены в проект)
 3. Собрать проект:
+
 `./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release`
 4. Настроить workspace:
+
 `source ~/%WORKSPACE%/install_isolated/setup.bash`
 
 Сборка **rviz** и тестирование:
