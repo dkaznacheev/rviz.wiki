@@ -3,7 +3,7 @@
 ### Цель 
 _Избавиться от hardcoded параметра в классе **rviz::MessageFilterDisplay**._ <br>
 Класс **MessageFilterDisplay**- базовый класс для всех плагинов визуализации робота, датчиков, системы координат и окружения в программе **rviz**. <br>
-![](https://github.com/dkaznacheev/rviz/blob/kinetic-devel/doc/add-display-dialog.png)
+![Виды дисплеев в rviz](https://github.com/dkaznacheev/rviz/blob/kinetic-devel/doc/add-display-dialog.png)
 <br> В его функционал входит сбор данных с помощью **rviz::Subscriber** и хранение их в очереди для последующей обработки. <br> 
 Изначально размер очереди был строго задан числом 10 в коде, поставленная задача — параметризовать его.
 ### Поставленные и решенные задачи
