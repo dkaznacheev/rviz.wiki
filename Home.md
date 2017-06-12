@@ -1,5 +1,5 @@
-#Проект №1: rviz::MessageFilterDisplay has a hardcoded subscriber queue size #1035
-# Проект по C++ СПбАУ 1 курс, Казначеев Дмитрий
+# Проект по C++ СПбАУ 1 курс, Казначеев Дмитрий 
+Проект №1: rviz::MessageFilterDisplay has a hardcoded subscriber queue size #1035
 ## Постановка цели и задач:
 ### Цель 
 _Избавиться от hardcoded параметра в классе **rviz::MessageFilterDisplay**._ <br>
