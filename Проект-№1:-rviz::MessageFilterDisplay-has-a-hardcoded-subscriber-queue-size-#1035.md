@@ -23,6 +23,7 @@
 `catkin_make -DCATKIN_WHITELIST_PACKAGES="rviz"`
 2. Запустить тесты:
 `catkin_make run_tests_rviz`
+
 За тестирование длины очереди отвечает пакет тестов QueueSizeProperty. 
 Результаты тестов можно найти:
 * В логах тестирования в консоли 
