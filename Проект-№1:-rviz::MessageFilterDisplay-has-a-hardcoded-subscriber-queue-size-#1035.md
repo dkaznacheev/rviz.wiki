@@ -25,6 +25,7 @@
 `catkin_make run_tests_rviz`
 
 За тестирование длины очереди отвечает пакет тестов QueueSizeProperty. 
+
 Результаты тестов можно найти:
 * В логах тестирования в консоли 
 * В файле`~/%WORKSPACE%/build/test_results/rviz/gtest-queue_size_test.xml`
